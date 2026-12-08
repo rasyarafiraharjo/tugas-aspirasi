@@ -1,0 +1,23 @@
+
+CREATE DATABASE pengaduan_sekolah;
+
+USE pengaduan_sekolah;
+
+CREATE TABLE aspirasi (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    kategori VARCHAR(100) NOT NULL,
+    isi TEXT NOT NULL,
+    tanggal TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE pengaduan (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    jenis VARCHAR(100) NOT NULL,
+    bagian VARCHAR(150) NOT NULL,
+    isi TEXT NOT NULL,
+    tanggal TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
